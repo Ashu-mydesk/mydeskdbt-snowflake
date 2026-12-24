@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: RAW_DATA
+    database: MYDESK
+    schema: PUBLIC
+    tables:
+      - name: STAGE_CUSTOMER
+
+
+  - name: ashish
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF1
+    tables:
+      - name: customer
+
+  - name: tpch_raw
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF1
+    tables:
+      - name: CUSTOMER

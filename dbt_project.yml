@@ -1,0 +1,15 @@
+name: 'mydeskdbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'mydeskdbt'  # Keep whatever profile name dbt init created for your Snowflake connection
+
+vars:
+  run_date: ""
+  batch_limit: 10
+
+models:
+  mydeskdbt:
+    +database: MYDESK
+  
+    
