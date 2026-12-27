@@ -149,7 +149,7 @@
 
 {% set archive_file %}
 
-    COPY FILES INTO @MYDESK.PUBLIC.MY_AWS_S3_STAGE/Archived_Files/
+    COPY FILES INTO @MYDESK.PUBLIC.MY_AWS_S3_STAGE/Archieve_Files/
     FROM @MYDESK.PUBLIC.MY_AWS_S3_STAGE/
     PATTERN = '{{ pattern }}'
     DETAILED_OUTPUT = TRUE;
@@ -158,7 +158,7 @@
 
 {% do log("Starting customer file archival...", info=True) %}
 
-{% set v_archive_file = run_query(archive_file) %}
+{% set v_archive_file = run_query(Archieve_Files) %}
 
 {% do log("Customer file archival completed.", info=True) %}
 
