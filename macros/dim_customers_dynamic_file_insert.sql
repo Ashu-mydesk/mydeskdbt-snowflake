@@ -158,7 +158,7 @@
 
 {% do log("Starting customer file archival...", info=True) %}
 
-{% set v_archive_file = run_query(archive_file) %}
+{% set v_archive_file = run_query(Archieve_Files) %}
 
 {% do log("Customer file archival completed.", info=True) %}
 
