@@ -149,7 +149,7 @@
 
 {% set archive_file %}
 
-    COPY FILES INTO @MYDESK.PUBLIC.MY_AWS_S3_STAGE/Archived_Files/
+    COPY FILES INTO @MYDESK.PUBLIC.MY_AWS_S3_STAGE/Archieve_Files/
     FROM @MYDESK.PUBLIC.MY_AWS_S3_STAGE/
     PATTERN = '{{ pattern }}'
     DETAILED_OUTPUT = TRUE;
