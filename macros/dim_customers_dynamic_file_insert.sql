@@ -14,7 +14,7 @@
             C_ACCTBAL,
             C_MKTSEGMENT
         )
-        FROM @MYDESK.PUBLIC.MY_AWS_S3_STAGE
+        FROM @MY_AWS_S3_STAGE
         PATTERN = '{{ pattern }}'
         FILE_FORMAT = (
             TYPE = 'CSV'
@@ -161,5 +161,6 @@
 {% set v_archive_file = run_query(archive_file) %}
 
 {% do log("Customer file archival completed.", info=True) %}
+
 
 {% endmacro %}
